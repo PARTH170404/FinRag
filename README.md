@@ -224,8 +224,8 @@ You'll get output like:
 
 | Variable | Default | Description |
 |---|---|---|
-| `LLM_PROVIDER` | `openai` | `openai`, `groq`, or `anthropic` |
-| `LLM_MODEL` | `gpt-4o-mini` | Model name for chosen provider |
+| `LLM_PROVIDER` | `groq` | `openai`, `groq`, or `anthropic` |
+| `LLM_MODEL` | `llama` | Model name for chosen provider |
 | `CHUNK_SIZE` | `512` | Characters per chunk |
 | `CHUNK_OVERLAP` | `64` | Overlap between chunks |
 | `TOP_K_RETRIEVE` | `20` | Candidates fetched from Milvus |
