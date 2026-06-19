@@ -1,0 +1,37 @@
+# ─── Core API ────────────────────────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# ─── Vector DB ───────────────────────────────────────────────────────────────
+pymilvus
+
+# ─── Embeddings & Reranking ──────────────────────────────────────────────────
+sentence-transformers
+torch
+transformers
+
+# ─── PDF parsing ─────────────────────────────────────────────────────────────
+pdfplumber
+PyMuPDF
+
+# ─── LLM Providers (install the ones you need) ───────────────────────────────
+openai
+groq
+anthropic
+
+# ─── Config ──────────────────────────────────────────────────────────────────
+python-dotenv
+
+# ─── Frontend ────────────────────────────────────────────────────────────────
+streamlit
+requests
+
+# ─── Dev / testing ───────────────────────────────────────────────────────────
+pytest
+httpx
+
+# ─── Optional: BCE models (uncomment if using ModelScope BCE) ────────────────
+# BCEmbedding
+# modelscope

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# Environment
+.env
+*.env
+
+# Data
+data/uploads/
+data/processed/
+*.pdf
+*.csv
+
+# Models (large files — download separately)
+/data/models/
+
+# Eval outputs
+eval_results.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker volumes
+docker/volumes/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/

@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What was the total revenue reported?",
+    "expected_source": "your_document.pdf",
+    "expected_answer_keywords": ["revenue", "billion"]
+  },
+  {
+    "question": "What are the key risk factors mentioned?",
+    "expected_source": "your_document.pdf",
+    "expected_answer_keywords": ["risk", "factors"]
+  },
+  {
+    "question": "What is the net income for the period?",
+    "expected_source": "your_document.pdf",
+    "expected_answer_keywords": ["net income", "profit"]
+  }
+]
